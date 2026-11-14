@@ -1,5 +1,17 @@
 # 🎭 PerformMe — Réinvente ton image, joue ton rôle
+- place : backstage
+- common actions : se maquiller, publier quelque chose sur le spectacle
+- fonds visuel ou photo de spectacles
+- - Ajoute une ambiance festive ou détendue à ton profil/blog :
+- publier quelque chose sur autre chose que le spectacle
+- Active un style visuel lié à la performance artistique :
+  - **Dance**, **Music**, ou **Stage/Scene**
 
+- publier des photos
+- unsual actions : maquillage numérique
+  - 
+- publier une fausse information sur ton profil/ marquer l"information comme fuasse pour toi
+- marquer une publication comme fausse pour toi
 ## 🧩 Concept
 
 **PerformMe** est une plateforme créative où tu choisis un thème — **hors des arts de la scène** (ex : cuisine, sport, tech, nature…) ou **dans les arts de la scène** (danse, musique, théâtre) — et tu publies du contenu autour de ce thème.  
@@ -23,7 +35,6 @@ Mais ce n’est pas tout : tu peux activer des **modes artistiques** pour transf
 - Active un style visuel lié à la performance artistique :
   - **Dance**, **Music**, ou **Stage/Scene**
 - Tes photos peuvent **ressembler à une performance**, même si elles restent personnelles
-- Exemple : une photo de toi en train de jardiner peut avoir un look "concert électro" ou "danse contemporaine"
 
 ---
 
@@ -70,7 +81,17 @@ Mais ce n’est pas tout : tu peux activer des **modes artistiques** pour transf
 - Pour **mélanger réalité et fiction**
 - Pour **créer un univers unique**, même temporaire
 - Pour **automatiser ton style** avec des outils intelligents
-
+=>
+["Trevor Dietrich",
+ "Gabrielle Bode",
+ "Newton Schmidt",
+ "Denisha Klein",
+ "Anisha Schoen",
+ "Rona Adams",
+ "Desmond Block",
+ "Lilliana Herzog",
+ "Arlyne Wintheiser",
+ "Lon Bergnaum"]
 ---
 
 ## 📦 Installation
